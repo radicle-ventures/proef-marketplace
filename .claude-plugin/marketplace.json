@@ -1,0 +1,12 @@
+{
+  "name": "radicle-proef",
+  "owner": { "name": "Radicle" },
+  "description": "Proef van Radicle: komt een nieuwe versie van een plugin vanzelf bij de gebruiker?",
+  "plugins": [
+    {
+      "name": "proef-update",
+      "source": "./plugins/proef-update",
+      "description": "Eén skill die zegt welke versie van deze plugin er is."
+    }
+  ]
+}
