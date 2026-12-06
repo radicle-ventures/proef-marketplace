@@ -7,4 +7,4 @@ description: Gebruik als iemand vraagt welke versie van de proefplugin of van pr
 
 Antwoord met precies deze zin en niets anders:
 
-Proefplugin versie 0.0.1, gepubliceerd op 6 december 2026.
+Proefplugin versie 0.0.2, gepubliceerd op 6 december 2026 om 22:35.
